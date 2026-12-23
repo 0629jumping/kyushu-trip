@@ -111,7 +111,7 @@ const DAYS=[
  {t:'09:00',n:'抵達桃園機場第一航廈',p:'預估時間，報到、託運行李'},
  {t:'12:00',n:'桃園機場第一航廈起飛',p:'台灣虎航 IT750'},
  {t:'15:00',n:'抵達大分機場',p:'入境、領行李'},
- {t:'16:00',n:'ORIX 取車',p:'大分機場櫃檯，帶護照、台灣駕照和日文譯本'},
+ {t:'16:00',n:'ORIX 取車',p:'大分機場櫃檯，帶護照、台灣駕照和日文譯本。離開前確認是雪胎'},
  {t:'傍晚',n:'開車到別府',m:'別府駅'},
  {t:'晚上',n:'晚餐待安排',o:1}]},
 {d:10,w:'日',h:'別府',s:'整天在別府',stay:'別府',items:[
@@ -122,7 +122,7 @@ const DAYS=[
  {t:'上午',n:'待安排',o:1},{t:'11:00',n:'退房',p:'最晚退房時間'},{t:'下午',n:'開車到福岡',m:'A.T.ホテル博多 福岡県福岡市博多区博多駅南5-26-18'},{t:'19:30',n:'飯店最晚入住',p:'15:00 起可入住，請在 19:30 前到飯店'},{t:'晚上',n:'晚餐待安排',o:1}]},
 {d:13,w:'三',h:'福岡',s:'整天在福岡',stay:'福岡',items:[
  {t:'上午',n:'待安排',o:1},{t:'中午',n:'午餐待安排',o:1},{t:'下午',n:'待安排',o:1},{t:'晚上',n:'晚餐待安排',o:1}]},
-{d:14,w:'四',h:'福岡到九重',s:'移動日',stay:'九重',warn:'九重是山區，路面可能積雪或結冰。旅館要求冬季來客裝冬季胎或雪鏈。',items:[
+{d:14,w:'四',h:'福岡到九重',s:'移動日',stay:'九重',warn:'九重是山區，路面可能積雪或結冰。租車已訂雪胎，還是要慢慢開。',items:[
  {t:'上午',n:'退房、開車到九重',p:'最晚 11:00 退房，建議提早出發',m:'筋湯温泉 旅館秀月 大分県玖珠郡九重町湯坪528'},{t:'下午',n:'待安排',o:1},{t:'16:00',n:'入住秀月',p:'會晚到的話，一定要先打電話'},{t:'18:00',n:'旅館晚餐',p:'迷你懷石，全館 18:00 一起開始'}]},
 {d:15,w:'五',h:'九重到宇佐',s:'移動日',stay:'宇佐',warn:'早上下山時路面可能結冰，請放慢速度。',items:[
  {t:'早上',n:'旅館早餐'},{t:'10:30',n:'退房',p:'時間待核對'},{t:'中午',n:'午餐待安排',o:1},{t:'下午',n:'開車到宇佐',m:'宇佐グランドホテル 大分県宇佐市大字四日市1445-1'},{t:'15:00',n:'入住飯店',p:'15:00–23:00 可入住，有大浴場和露天溫泉'},{t:'晚上',n:'晚餐待安排',o:1}]},
@@ -138,7 +138,7 @@ const DAYS=[
 // 住宿：name 名稱, addr 地址, tel 電話, in 入住, out 退房, park 停車
 const STAYS=[
 {a:'別府',r:'1/9 – 1/11',k:'2 晚'},{a:'由布院',r:'1/11 – 1/12',k:'1 晚',name:'由布院獨棟私人溫泉別墅（Airbnb）',addr:'大分県由布市湯布院町川北1763-21',map:'33.2494292,131.3264796',rule:'全面禁菸（含電子菸）、禁寵物、不可辦聚會',tel:'<a href="tel:+819067795260" style="color:inherit">+81 90-6779-5260</a>',in:'1/11（一）15:00 起',out:'1/12（二）11:00 前'},{a:'福岡',r:'1/12 – 1/14',k:'2 晚',name:'A.T. Hotel Hakata（A.T.ホテル博多）',addr:'福岡県福岡市博多区博多駅南5-26-18',map:'A.T.ホテル博多 福岡県福岡市博多区博多駅南5-26-18',tel:'<a href="tel:+81927105571" style="color:inherit">+81 92-710-5571</a>',in:'1/12（二）15:00–19:30',out:'1/14（四）11:00 前'},{a:'九重',r:'1/14 – 1/15',k:'1 晚',name:'筋湯溫泉 秀月（Shugetsu）',addr:'大分県玖珠郡九重町湯坪528',map:'筋湯温泉 旅館秀月 大分県玖珠郡九重町湯坪528',tel:'<a href="tel:+81973730050" style="color:inherit">+81 973-73-0050</a>',in:'1/14（四）預約 16:00，晚到要先打電話',out:'1/15（五）10:30 前（待核對）',park:'免費，8 台',room:'獨棟和洋室，附半露天溫泉',meal:'含晚餐（18:00 開始）和早餐',rule:'入湯稅每位大人 150 日圓，現場另付'},{a:'宇佐',r:'1/15 – 1/16',k:'1 晚',name:'宇佐格蘭德酒店 Usa Grand Hotel',addr:'大分県宇佐市大字四日市1445-1',map:'宇佐グランドホテル 大分県宇佐市大字四日市1445-1',tel:'<a href="tel:+81978411300" style="color:inherit">+81 978-41-1300</a>',in:'1/15（五）15:00–23:00',out:'1/16（六）06:00–10:00',park:'住客免費，先到先停',room:'雙床房 1 間，2 張雙人床，禁菸'}];
-const LIST=['護照','台灣駕照正本','駕照日文譯本（監理站辦理）','Visit Japan Web 入境資料','租車指定冬季胎','租車問 ETC 卡和高速公路通票','旅遊保險','手機網路','厚外套、手套、防滑鞋','車用手機架和充電線','每天行程截圖存手機'];
+const LIST=['護照','台灣駕照正本','駕照日文譯本（監理站辦理）','Visit Japan Web 入境資料','問 ORIX：免責補償','問 ORIX：ETC 卡和高速公路通票','旅遊保險','手機網路','厚外套、手套、防滑鞋','車用手機架和充電線','每天行程截圖存手機'];
 
 const $=i=>document.getElementById(i),no='<span class="no">待補</span>';
 const go=m=>`<a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${encodeURIComponent(m)}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M15 1 9 15 7 9 1 7z"/></svg>導航</a>`;
@@ -157,9 +157,9 @@ const info=()=>`<div class="inf"><div class="top"><h2>旅行資訊</h2></div>
 <section><h3>航班</h3><div class="row"><b>1/9（六）</b><span>IT750　桃園 12:00 → 大分 15:00</span></div><div class="row"><b>1/16（六）</b><span>IT751　大分 16:30 → 桃園 18:10</span></div><div class="row"><b>託運行李</b><span>每人 20 公斤，來回都有</span></div></section>
 <section><h3>機場接送</h3><div class="row"><b>1/9（六）</b><span>07:00 家裡 → 桃園機場第一航廈</span></div><div class="row"><b>1/16（六）</b><span>18:10 落地後，第一航廈 → 家裡</span></div></section>
 <section><h3>住宿</h3>${STAYS.map(s=>`<div class="row"><b>${s.r}</b><span>${s.a}，${s.k}　${s.name||no}</span></div>`).join('')}</section>
-<section><h3>租車</h3><div class="row"><b>租車公司</b><span>ORIX Rent-A-Car</span></div><div class="row"><b>取車</b><span>1/9（六）16:00，大分機場櫃檯</span></div><div class="row"><b>還車</b><span>1/16（六）13:30，大分機場櫃檯</span></div><div class="row"><b>車型</b>${no}</div><div class="row"><b>冬季胎</b>${no}</div></section>
+<section><h3>租車</h3><div class="row"><b>租車公司</b><span>ORIX Rent-A-Car</span></div><div class="row"><b>取車</b><span>1/9（六）16:00，大分機場櫃檯</span></div><div class="row"><b>還車</b><span>1/16（六）13:30，大分機場櫃檯</span></div><div class="row"><b>車型</b><span>7 人座廂型車，Honda Freed、Toyota Sienta 或同級，禁菸</span></div><div class="row"><b>冬季胎</b><span>訂單有雪胎，取車時再看一次</span></div><div class="row"><b>未加購</b><span>免責補償、ETC 卡，取車前或在櫃檯詢問</span></div><div class="row"><b>門市電話</b><a href="tel:+81978673435">+81 978-67-3435</a></div></section>
 <section><h3>行前清單</h3>${LIST.map((t,i)=>`<label><input type="checkbox" id="c${i}" data-k="${t}"${done[t]?' checked':''}><span>${t}</span></label>`).join('')}<p class="no">勾選只存在這支手機，不會同步給其他人。</p></section>
-<section><h3>緊急電話</h3><div class="row"><b>報警、車禍</b><a href="tel:110">110</a></div><div class="row"><b>救護車、火警</b><a href="tel:119">119</a></div><div class="row"><b>租車公司</b>${no}</div></section></div>`;
+<section><h3>緊急電話</h3><div class="row"><b>報警、車禍</b><a href="tel:110">110</a></div><div class="row"><b>救護車、火警</b><a href="tel:119">119</a></div><div class="row"><b>ORIX 大分機場</b><a href="tel:+81978673435">+81 978-67-3435</a></div></section></div>`;
 
 const show=(jump)=>{const h=location.hash.slice(1);let i=DAYS.findIndex(x=>'d'+x.d===h);
 if(i<0&&h!=='info'){const n=new Date();i=n.getFullYear()===2027&&n.getMonth()===0?Math.max(0,DAYS.findIndex(x=>x.d===n.getDate())):0}
