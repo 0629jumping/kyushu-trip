@@ -110,7 +110,8 @@ const DAYS=[
  {t:'07:00',n:'家裡出發',p:'機場接送，4 人'},
  {t:'09:00',n:'抵達桃園機場第一航廈',p:'預估時間，報到、託運行李'},
  {t:'12:00',n:'桃園機場第一航廈起飛',p:'台灣虎航 IT750'},
- {t:'15:00',n:'抵達大分機場',p:'入境、領行李，到 ORIX 機場櫃檯取車（租車待確認）'},
+ {t:'15:00',n:'抵達大分機場',p:'入境、領行李'},
+ {t:'16:00',n:'ORIX 取車',p:'大分機場櫃檯，帶護照、台灣駕照和日文譯本'},
  {t:'傍晚',n:'開車到別府',m:'別府駅'},
  {t:'晚上',n:'晚餐待安排',o:1}]},
 {d:10,w:'日',h:'別府',s:'整天在別府',stay:'別府',items:[
@@ -127,7 +128,8 @@ const DAYS=[
  {t:'早上',n:'旅館早餐'},{t:'10:30',n:'退房',p:'時間待核對'},{t:'中午',n:'午餐待安排',o:1},{t:'下午',n:'開車到宇佐',m:'宇佐グランドホテル 大分県宇佐市大字四日市1445-1'},{t:'15:00',n:'入住飯店',p:'15:00–23:00 可入住，有大浴場和露天溫泉'},{t:'晚上',n:'晚餐待安排',o:1}]},
 {d:16,w:'六',h:'宇佐到大分機場',s:'回家日',items:[
  {t:'10:00',n:'退房',p:'最晚退房時間'},{t:'上午',n:'待安排',o:1},
- {t:'14:00',n:'ORIX 還車、到機場報到',p:'預估時間，等租車確認後再調整',m:'大分空港'},
+ {t:'12:20',n:'開車到大分機場',p:'車程約 50 分鐘，還車前先加滿油',m:'大分空港'},
+ {t:'13:30',n:'ORIX 還車',p:'大分機場櫃檯，還完車去報到'},
  {t:'16:30',n:'大分機場起飛',p:'台灣虎航 IT751'},
  {t:'18:10',n:'抵達桃園機場第一航廈'},
  {t:'19:00',n:'機場接送上車',p:'預估時間，入境、領完行李後'},
@@ -155,7 +157,7 @@ const info=()=>`<div class="inf"><div class="top"><h2>旅行資訊</h2></div>
 <section><h3>航班</h3><div class="row"><b>1/9（六）</b><span>IT750　桃園 12:00 → 大分 15:00</span></div><div class="row"><b>1/16（六）</b><span>IT751　大分 16:30 → 桃園 18:10</span></div><div class="row"><b>託運行李</b><span>每人 20 公斤，來回都有</span></div></section>
 <section><h3>機場接送</h3><div class="row"><b>1/9（六）</b><span>07:00 家裡 → 桃園機場第一航廈</span></div><div class="row"><b>1/16（六）</b><span>18:10 落地後，第一航廈 → 家裡</span></div></section>
 <section><h3>住宿</h3>${STAYS.map(s=>`<div class="row"><b>${s.r}</b><span>${s.a}，${s.k}　${s.name||no}</span></div>`).join('')}</section>
-<section><h3>租車</h3><div class="row"><b>租車公司</b><span>ORIX Rent-A-Car（待確認）</span></div><div class="row"><b>取車／還車</b><span>大分機場櫃檯，時間${no}</span></div><div class="row"><b>冬季胎</b>${no}</div></section>
+<section><h3>租車</h3><div class="row"><b>租車公司</b><span>ORIX Rent-A-Car</span></div><div class="row"><b>取車</b><span>1/9（六）16:00，大分機場櫃檯</span></div><div class="row"><b>還車</b><span>1/16（六）13:30，大分機場櫃檯</span></div><div class="row"><b>車型</b>${no}</div><div class="row"><b>冬季胎</b>${no}</div></section>
 <section><h3>行前清單</h3>${LIST.map((t,i)=>`<label><input type="checkbox" id="c${i}" data-k="${t}"${done[t]?' checked':''}><span>${t}</span></label>`).join('')}<p class="no">勾選只存在這支手機，不會同步給其他人。</p></section>
 <section><h3>緊急電話</h3><div class="row"><b>報警、車禍</b><a href="tel:110">110</a></div><div class="row"><b>救護車、火警</b><a href="tel:119">119</a></div><div class="row"><b>租車公司</b>${no}</div></section></div>`;
 
