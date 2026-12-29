@@ -249,6 +249,7 @@ ${x.near?`<section class="box"><h3>${x.near.h}</h3><dl><dt>店名</dt><dd>${x.ne
 <div class="pn">${p?`<a href="#d${p.d}">前一天 1/${p.d}</a>`:'<span></span>'}${n?`<a href="#d${n.d}">後一天 1/${n.d}</a>`:'<a href="#info">旅行資訊</a>'}</div>`};
 
 const info=()=>`<div class="inf"><div class="top"><h2>旅行資訊</h2></div>
+<section><h3>退稅</h3><p>日本改新制了，店裡不能直接退，要到機場辦。</p><div class="row"><b>買的時候</b><span>出示護照，先付含稅價。同一家店、同一天、同一人，未稅滿 5,000 日圓才能退（含稅約 5,500，食品約 5,400）</span></div><div class="row"><b>百貨、商場</b><span>百貨公司的櫃位通常算同一家，可以合計。商場和 Outlet 的店各算各的，有共用免稅櫃檯的才可能合計，結帳前先問</span></div><div class="row"><b>舉例（未稅）</b><span>可以退：博多阪急百貨，化妝品 3,000＋伴手禮 2,500＝5,500<br>通常不行：運河城，A 店 3,000、B 店 2,500，各自不到 5,000</span></div><div class="row"><b>收據</b><span>全部留著，不要丟</span></div><div class="row"><b>1/16 機場</b><span><strong>託運行李前</strong>，帶護照、收據和所有要退稅的東西去辦。行李託運後就不能辦了</span></div></section>
 <section><h3>航班</h3><div class="row"><b>1/9（六）</b><span>IT750　桃園 12:00 → 大分 15:00</span></div><div class="row"><b>1/16（六）</b><span>IT751　大分 16:30 → 桃園 18:10</span></div><div class="row"><b>託運行李</b><span>每人 20 公斤，來回都有</span></div></section>
 <section><h3>機場接送</h3><div class="row"><b>1/9（六）</b><span>07:00 家裡 → 桃園機場第一航廈</span></div><div class="row"><b>1/16（六）</b><span>18:10 落地後，第一航廈 → 家裡</span></div></section>
 <section><h3>住宿</h3>${STAYS.map(s=>`<div class="row"><b>${s.r}</b><span>${s.a}，${s.k}　${s.name||no}</span></div>`).join('')}</section>
